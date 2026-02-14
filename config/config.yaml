@@ -1,0 +1,17 @@
+database:
+  host: ${DB_HOST}
+  port: ${DB_PORT}
+  name: ${DB_NAME}
+  user: ${DB_USER}
+  password: ${DB_PASSWORD}
+
+data_generation:
+  customers_count: 1000
+  products_count: 500
+  transactions_count: 10000
+  start_date: "2024-01-01"
+  end_date: "2024-12-31"
+
+pipeline:
+  batch_size: 1000
+  log_level: INFO
